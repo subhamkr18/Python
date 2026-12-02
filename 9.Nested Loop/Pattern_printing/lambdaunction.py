@@ -10,7 +10,7 @@ print(check_sign(-7))
 add = lambda a, b: a + b
 print(add(5, 3))
 
-
+#lambda function
 add = lambda a, b: a + b
 square = lambda x: x ** 2
 
