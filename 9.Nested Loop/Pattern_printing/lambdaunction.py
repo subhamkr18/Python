@@ -14,5 +14,6 @@ print(add(5, 3))
 add = lambda a, b: a + b
 square = lambda x: x ** 2
 
+#ffunction call 
 print(add(5, 3))    # 8
 print(square(6))  # 36
