@@ -14,5 +14,5 @@ def greet(name,age,gender):
 n=input("Enter name: ")
 a= int(input("Enter age: "))
 g= (input("Enter Gender: "))
-
+#function call
 greet(n,a,g) # passed 3 parameter from user input
