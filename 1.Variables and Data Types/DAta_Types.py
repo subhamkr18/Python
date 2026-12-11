@@ -31,3 +31,8 @@ print(marks) # 0.35
 marks_new = round(marks,3)
 print(format(marks, ".17f"))
 print(marks_new)
+
+# Boolean Datatype
+# True , False
+
+print(age>18) # True if age >18 else False
