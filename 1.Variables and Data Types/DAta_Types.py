@@ -24,3 +24,10 @@ print(price)
 print(marks)
 print(small)
 print(large)
+
+marks = 0.12 + 0.23
+print(marks) # 0.35
+
+marks_new = round(marks,3)
+print(format(marks, ".17f"))
+print(marks_new)
