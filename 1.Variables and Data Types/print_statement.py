@@ -16,3 +16,8 @@ print(gender)
 
 # F-strings
 print(f"Your name is {name}, age is {age} years and gender is {gender}")
+
+# for big values we can use _ python will understant it
+
+population = 150_000_000
+print(population) # output= 1500000000
