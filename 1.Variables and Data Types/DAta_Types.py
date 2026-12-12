@@ -25,6 +25,7 @@ print(marks)
 print(small)
 print(large)
 
+#adding two floats manualy is not equal to the direct value ex- 0.1+0.3 is not == 0.3 due to float precision
 marks = 0.12 + 0.23
 print(marks) # 0.35
 
