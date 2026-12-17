@@ -5,3 +5,5 @@ print(li[2])
 #delete last element from the list
 li.pop()
 print(li)
+
+li.pop(li[2])
