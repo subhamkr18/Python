@@ -7,3 +7,6 @@ li.pop()
 print(li)
 
 li.pop(li[2])
+
+li.append(8)
+print(li)
