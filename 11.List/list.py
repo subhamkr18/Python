@@ -13,3 +13,8 @@ print(li)
 
 li[2]=7
 print(li)
+
+li2=[4,3,7,6,5]
+
+li3=li+li2
+print(li3)
