@@ -8,3 +8,8 @@ for x in li:
     li2.append(x**2)
 
 print(li2)
+
+#searching in list
+for i in li:
+    if i==4:
+        print(i)
