@@ -1,3 +1,4 @@
+# function to split even and odd 
 def split_even_odd(nums):
     evens = []
     odds = []
