@@ -7,4 +7,4 @@ def max_frequency(nums: list) -> int:
             best = freq[item]
     return best
 
-print(max_frequency([4, 4, 1, 2, 4, 2]))  # 3
+print(max_frequency([4, 4, 1, 2, 4, 2]))
